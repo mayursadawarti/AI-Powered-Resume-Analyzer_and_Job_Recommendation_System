@@ -212,12 +212,12 @@ Both components contribute to evaluating how relevant a job role is to the uploa
 
 ## 👨‍💻 Author
 
-**Sarthak Udapure**
+**Mayur Sadawarti**
 
 AI and Machine Learning Enthusiast
 
-- GitHub: https://github.com/sarthak2405u
-- LinkedIn: www.linkedin.com/in/sarthak-udapure-1a2a47265
+- GitHub: https://github.com/mayursadawarti
+- LinkedIn: https://www.linkedin.com/in/mayur-sadawarti-1a4860344
 
 ## ⭐ Support
 
